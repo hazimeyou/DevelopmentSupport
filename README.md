@@ -8,7 +8,7 @@
 - 通知: Actions の Job Summary と失敗 Annotation。外部通知・製品の診断送信は未実装。
 - 診断: 同意と匿名化を前提とする仕様案。
 
-**試作段階です。GitHub上の実機検証・製品への適用・公開はまだ実施していません。**
+**試作段階です。GitHub上の実機検証・製品への適用は検証段階です。正式製品の公開とは独立しています。**
 
 ## ドキュメント
 
@@ -19,3 +19,7 @@
 ## ローカル検証
 
 Windows上のPythonとPowerShellにて `python tests/smoke.py` を実行します。GitHub通信はモック化されています。
+
+## ライセンス
+
+MIT。詳細は [LICENSE](LICENSE) を参照してください。
