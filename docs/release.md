@@ -37,3 +37,7 @@
 ## 試作時の検証
 - Windows のローカル環境で `python tests/smoke.py` を実行し22/22合格。実PowerShellアダプター（合成ファイル）とローカル一時Gitリポジトリを使用。HTTPSは全件オフラインモック。
 - 2つのYAMLファイルの構文読み込み成功。GitHub上での workflow_call、公式ランナー、認証付きREST・実アセットアップロード、各製品の実ビルドは未検証。
+
+## ランナー固定と呼び出し権限
+- windows-2025 / ubuntu-24.04 / macos-15 の固定ラベルのみを受理する。ドラフト・通知は ubuntu-24.04。latest は OS 更新で固定 Python の取得に失敗し得るため使わない。
+- 呼び出しジョブは contents: write を宣言する必要がある（GitHub はスキップ予定の draft ジョブも権限検査する）。実際の build と notification は contents: read、手動リハーサルでは draft 自体をスキップする。
