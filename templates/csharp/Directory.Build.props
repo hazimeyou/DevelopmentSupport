@@ -1,0 +1,8 @@
+<Project>
+    <!-- 新規小規模プロジェクト向け。既存製品には差分確認して反映する。 -->
+    <PropertyGroup>
+        <Nullable>enable</Nullable>
+        <ImplicitUsings>disable</ImplicitUsings>
+        <EnableNETAnalyzers>true</EnableNETAnalyzers>
+    </PropertyGroup>
+</Project>
