@@ -24,3 +24,6 @@ dotnet run --project tests/ReadableExample.Tests
 - 既存: 設定の上書き禁止。既存の改行、Nullable、ImplicitUsings、Analyzers、警告の扱い、公開 API を確認して部分移行する。NuGet.Config をそのままコピーしない。
 - ID・実行環境・更新方式は各製品の仕様に合わせる。共通リリース呼び出しテンプレートは一律自動適用しない。
 - サンプルソースは DevelopmentSupport の MIT ライセンスで利用できる。新規製品に MIT を採用するか、第三者依存の条件が何かは別途確認する。正式公開や通知外部送信はこのテンプレートに含まれない。
+
+## 自動試験の非干渉
+通常ビルド・テストはバックグラウンドで行い、標準出力と標準エラーを個別に記録する。製品側でダイアログ・ブラウザ・外部ツールを提供する場合は、テスト用mock/DIに置換できるよう分離する。警告・確認の製品版の既定動作は変えない。実機GUI受入は本人許可の別枠として扱う。詳細は DevelopmentSupport の docs/background-testing.md（NT-01〜NT-06）。

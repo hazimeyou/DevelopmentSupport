@@ -34,3 +34,8 @@ Python 3.10 以降と PowerShell を使います。GitHub 通信はモック化�
 ## ライセンス
 
 MIT。詳細は [LICENSE](LICENSE) を参照してください。
+
+## 自動試験時の作業干渉防止
+[自動試験の非干渉規約（NT-01〜NT-06）](docs/background-testing.md)を参照。通常テストと実機GUI受入を分離する。各製品への適用・実測は個別作業。
+
+- python tests/check_background_policy.py — 非干渉規約およびテンプレート参照の静的検査（実機GUIの検査ではない）。
