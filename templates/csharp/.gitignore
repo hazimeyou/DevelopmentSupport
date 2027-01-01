@@ -1,0 +1,7 @@
+# Generated build/IDE files only.
+[Bb]in/
+[Oo]bj/
+.vs/
+TestResults/
+artifacts/
+*.user
